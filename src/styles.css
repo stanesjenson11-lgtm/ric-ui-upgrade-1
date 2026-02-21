@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Roboto', -apple-system, Helvetica, sans-serif;
+    background-color: #F2F2F2;
+  }
+}
+
+@layer components {
+  .select-custom {
+    @apply appearance-none border rounded px-2 py-1 text-xs bg-white cursor-pointer;
+  }
+  .table-diff-positive {
+    color: #E74C3C;
+    font-weight: 500;
+  }
+  .table-diff-zero {
+    color: #27AE60;
+    font-weight: 500;
+  }
+}

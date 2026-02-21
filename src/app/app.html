@@ -1,0 +1,402 @@
+<div class="min-h-screen bg-[#F2F2F2] font-roboto">
+
+  <!-- Top Navigation Bar -->
+  <nav class="bg-[#1D4666] w-full">
+    <div class="flex items-center justify-between px-4 py-0 h-10">
+      <!-- Left: Logo + Nav Links -->
+      <div class="flex items-center gap-0">
+        <!-- Logo -->
+        <div class="flex items-center pr-4">
+          <span class="text-white font-bold text-base tracking-tight">inTELOS</span>
+          <span class="text-white text-[10px] align-super leading-none font-normal">fp</span>
+        </div>
+
+        <!-- Nav Links -->
+        <div class="flex items-center h-10">
+          <!-- Admin Dashboard -->
+          <a href="#" class="flex items-center gap-1 px-3 h-10 text-white text-xs font-medium tracking-wide hover:bg-white/10 transition-colors">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 0V5.34375H5.34375V0H0ZM4 4H1.34375V1.34375H4V4ZM0 6.65625V12H5.34375V6.65625H0ZM4 10.6562H1.34375V8H4V10.6562ZM6.65625 0V5.34375H12V0H6.65625ZM10.6562 4H8V1.34375H10.6562V4ZM6.65625 6.65625V12H12V6.65625H6.65625ZM10.6562 10.6562H8V8H10.6562V10.6562Z" fill="white"/>
+            </svg>
+            <span>ADMIN DASHBOARD</span>
+          </a>
+
+          <!-- Clients & Advisors -->
+          <a href="#" class="flex items-center gap-1 px-3 h-10 text-white text-xs font-medium tracking-wide hover:bg-white/10 transition-colors">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 6.65625H10.6562V7.65625H8V6.65625ZM8 8.65625H10.6562V9.65625H8V8.65625ZM12 3.3125H8.65625V1.3125C8.65625 0.59375 8.0625 0 7.3125 0H6C5.25 0 4.65625 0.59375 4.65625 1.3125V3.3125H1.3125C0.59375 3.3125 0 3.9375 0 4.65625V12C0 12.7188 0.59375 13.3125 1.3125 13.3125H12C12.7188 13.3125 13.3125 12.7188 13.3125 12V4.65625C13.3125 3.9375 12.7188 3.3125 12 3.3125ZM6 3.3125V1.3125H7.3125V4.65625H6V3.3125ZM12 12H1.3125V4.65625H4.65625C4.65625 5.375 5.25 6 6 6H7.3125C8.0625 6 8.65625 5.375 8.65625 4.65625H12V12ZM3.65625 7.65625C3.65625 7.09375 4.09375 6.65625 4.65625 6.65625C5.21875 6.65625 5.65625 7.09375 5.65625 7.65625C5.65625 8.21875 5.21875 8.65625 4.65625 8.65625C4.09375 8.65625 3.65625 8.21875 3.65625 7.65625ZM6.03125 9.4375C5.625 9.25 5.15625 9.15625 4.65625 9.15625C4.15625 9.15625 3.6875 9.25 3.28125 9.4375C2.90625 9.59375 2.65625 9.96875 2.65625 10.375V10.6562H6.65625V10.375C6.65625 9.96875 6.40625 9.59375 6.03125 9.4375Z" fill="white"/>
+            </svg>
+            <span>CLIENTS &amp; ADVISORS</span>
+          </a>
+
+          <!-- Calculators (with dropdown arrow) -->
+          <a href="#" class="flex items-center gap-1 px-3 h-10 text-white text-xs font-medium tracking-wide hover:bg-white/10 transition-colors">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14.3986 11.9795L8.36735 5.91705C8.9611 4.35455 8.6486 2.54205 7.3986 1.26079C5.86735 -0.270455 3.4611 -0.395455 1.7736 0.823295L4.3361 3.38579L3.3986 4.3233L0.836097 1.79204C-0.413903 3.47955 -0.257653 5.85455 1.2736 7.3858C2.5236 8.6358 4.30485 8.94829 5.86735 8.38579L11.9298 14.4483C12.2111 14.7295 12.6173 14.7295 12.8673 14.4483L14.3986 12.917C14.6798 12.667 14.6798 12.2608 14.3986 11.9795Z" fill="white"/>
+            </svg>
+            <span>CALCULATORS</span>
+            <svg width="8" height="5" viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 0L5.34375 3.34375L8.6875 0H2Z" fill="white"/>
+            </svg>
+          </a>
+
+          <!-- Training -->
+          <a href="#" class="flex items-center gap-1 px-3 h-10 text-white text-xs font-medium tracking-wide hover:bg-white/10 transition-colors">
+            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2.6875 9.3125H8V10.6562H2.6875V9.3125ZM2.6875 6.65625H8V8H2.6875V6.65625ZM6.6875 0H1.34375C0.625 0 0 0.59375 0 1.3125V12C0 12.7188 0.59375 13.3125 1.34375 13.3125H9.34375C10.0625 13.3125 10.6875 12.7188 10.6875 12V4L6.6875 0ZM9.34375 12H1.34375V1.3125H6V4.65625H9.34375V12Z" fill="white"/>
+            </svg>
+            <span>TRAINING</span>
+          </a>
+
+          <!-- Trash -->
+          <a href="#" class="flex items-center gap-1 px-3 h-10 text-white text-xs font-medium tracking-wide hover:bg-white/10 transition-colors">
+            <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7.3125 4V10.6562H2V4H7.3125ZM6.3125 0H3L2.3125 0.65625H0V2H9.3125V0.65625H7L6.3125 0ZM8.65625 2.65625H0.65625V10.6562C0.65625 11.4062 1.25 12 2 12H7.3125C8.0625 12 8.65625 11.4062 8.65625 10.6562V2.65625Z" fill="white"/>
+            </svg>
+            <span>TRASH</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Title + Icons -->
+      <div class="flex items-center gap-4">
+        <span class="text-white font-medium text-base">Retirement Income Planner</span>
+        <button class="text-white hover:text-white/80 transition-colors">
+          <svg width="13" height="15" viewBox="0 0 13 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6.01172 14.625C6.82031 14.625 7.52344 13.957 7.52344 13.1484H4.5C4.5 13.957 5.20312 14.625 6.01172 14.625ZM10.5117 10.125V6.39844C10.5117 4.07812 9.28125 2.14453 7.13672 1.65234V1.125C7.13672 0.527344 6.64453 0 6.01172 0C5.37891 0 4.88672 0.527344 4.88672 1.125V1.65234C2.74219 2.14453 1.51172 4.07812 1.51172 6.39844V10.125L0 11.6367V12.375H12.0234V11.6367L10.5117 10.125ZM9 10.8984H3.02344V6.39844C3.02344 4.53516 4.14844 3.02344 6.01172 3.02344C7.875 3.02344 9 4.53516 9 6.39844V10.8984Z" fill="white"/>
+          </svg>
+        </button>
+        <button class="text-white hover:text-white/80 transition-colors">
+          <svg width="4" height="13" viewBox="0 0 4 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.51172 3.02344C2.32031 3.02344 3.02344 2.32031 3.02344 1.51172C3.02344 0.703125 2.32031 0 1.51172 0C0.703125 0 0 0.703125 0 1.51172C0 2.32031 0.703125 3.02344 1.51172 3.02344ZM1.51172 4.5C0.703125 4.5 0 5.20312 0 6.01172C0 6.82031 0.703125 7.52344 1.51172 7.52344C2.32031 7.52344 3.02344 6.82031 3.02344 6.01172C3.02344 5.20312 2.32031 4.5 1.51172 4.5ZM1.51172 9C0.703125 9 0 9.70312 0 10.5117C0 11.3203 0.703125 12.0234 1.51172 12.0234C2.32031 12.0234 3.02344 11.3203 3.02344 10.5117C3.02344 9.70312 2.32031 9 1.51172 9Z" fill="white"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Secondary Toolbar -->
+  <div class="bg-white border-b border-gray-200 shadow-sm px-4 py-3 flex items-center justify-between">
+    <button class="bg-[#1D4666] text-white text-xs font-medium uppercase px-4 py-1.5 rounded shadow-sm hover:bg-[#234E76] transition-colors tracking-wide">
+      Back
+    </button>
+    <div class="flex items-center gap-3">
+      <div class="border-b border-[#CED4DA] bg-[#F9FAFB] px-2 py-1 w-64">
+        <input
+          type="text"
+          [ngModel]="planName()"
+          (ngModelChange)="planName.set($event)"
+          placeholder="Plan name"
+          class="bg-transparent text-sm text-gray-500 outline-none w-full placeholder-gray-400"
+        />
+      </div>
+      <button class="bg-[#6B7280] text-white text-xs font-medium uppercase px-4 py-1.5 rounded shadow-sm hover:bg-gray-600 transition-colors tracking-wide">
+        Save
+      </button>
+      <button class="bg-[#1D4666] text-white text-xs font-medium uppercase px-4 py-1.5 rounded shadow-sm hover:bg-[#234E76] transition-colors tracking-wide flex items-center gap-1">
+        <svg width="9" height="10" viewBox="0 0 9 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.14844 3.5H5.82422V0H2.32422V3.5H0L4.07422 7.57422L8.14844 3.5ZM3.5 4.67578V1.17578H4.64844V4.67578H5.33203L4.07422 5.93359L2.81641 4.67578H3.5ZM0 8.75H8.14844V9.92578H0V8.75Z" fill="white"/>
+        </svg>
+        PDF
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="px-4 py-4 max-w-[1280px] mx-auto">
+
+    <!-- Plan Comparison Cards + VS Badge -->
+    <div class="flex items-stretch gap-4 mb-4 relative">
+      <!-- Current Plan Card -->
+      <div class="flex-1 bg-white border border-gray-200 rounded shadow-sm p-0 overflow-hidden">
+        <div class="px-6 py-2 border-b border-gray-100">
+          <div class="flex items-center justify-between">
+            <span class="text-[#1D4666] text-sm font-medium">Current Plan</span>
+            <div class="relative">
+              <select class="text-xs font-medium border border-black/70 rounded px-2 py-1 appearance-none pr-6 bg-white cursor-pointer">
+                <option>2026 (zach at 4)</option>
+              </select>
+              <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                <path d="M1 1L5 5L9 1" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-4 pt-3">
+          <div class="flex flex-wrap gap-x-4 gap-y-2">
+            <!-- RMD Options -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">RMD Options</label>
+              <div class="relative">
+                <select class="text-[10px] border border-black/80 rounded px-2 py-1 appearance-none pr-6 bg-white w-28 cursor-pointer text-gray-700">
+                  <option>plan1 (Feb 11)</option>
+                </select>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M0 0L4.2 4.2L8.4 0" stroke="#6B7280" stroke-width="1.575" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Social Security Options -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Social Security Options</label>
+              <div class="relative">
+                <select class="text-[10px] border border-black/80 rounded px-2 py-1 appearance-none pr-6 bg-white w-28 cursor-pointer text-gray-700">
+                  <option>Claim Early</option>
+                </select>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M0 0L4.2 4.2L8.4 0" stroke="#6B7280" stroke-width="1.575" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Primary Benefits Claimed -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Primary Benefits Claimed</label>
+              <div class="relative">
+                <input type="text" value="06/05/2084" class="text-[10px] border border-black/80 rounded px-2 py-1 bg-white w-28 text-gray-700 pr-7" placeholder="mm/dd/yyyy"/>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="12" height="13" viewBox="0 0 12 13" fill="none">
+                  <path d="M10.5 1.17578H9.89844V0H8.75V1.17578H2.89844V0H1.75V1.17578H1.14844C0.519531 1.17578 0 1.69531 0 2.35156V11.6758C0 12.3047 0.519531 12.8516 1.14844 12.8516H10.5C11.1289 12.8516 11.6484 12.3047 11.6484 11.6758V2.35156C11.6484 1.69531 11.1289 1.17578 10.5 1.17578ZM10.5 11.6758H1.14844V5.25H10.5V11.6758ZM10.5 4.10156H1.14844V2.35156H10.5V4.10156Z" fill="#9CA3AF"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Secondary Benefits Claimed -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Secondary Benefits Claimed</label>
+              <div class="relative">
+                <input type="text" class="text-[10px] border border-black/80 rounded px-2 py-1 bg-white w-28 text-gray-400 pr-7" placeholder="mm/dd/yyyy"/>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="12" height="13" viewBox="0 0 12 13" fill="none">
+                  <path d="M10.5 1.17578H9.89844V0H8.75V1.17578H2.89844V0H1.75V1.17578H1.14844C0.519531 1.17578 0 1.69531 0 2.35156V11.6758C0 12.3047 0.519531 12.8516 1.14844 12.8516H10.5C11.1289 12.8516 11.6484 12.3047 11.6484 11.6758V2.35156C11.6484 1.69531 11.1289 1.17578 10.5 1.17578ZM10.5 11.6758H1.14844V5.25H10.5V11.6758ZM10.5 4.10156H1.14844V2.35156H10.5V4.10156Z" fill="#9CA3AF"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Actions -->
+          <div class="flex gap-2 mt-3 justify-end">
+            <button (click)="onCalculate()" class="bg-[#234E76] text-white text-xs font-medium uppercase px-4 py-1.5 rounded shadow tracking-wide hover:bg-[#1D4666] transition-colors">Calculate</button>
+            <button (click)="onReset()" class="bg-white text-gray-600 text-xs font-medium uppercase px-4 py-1.5 rounded border border-gray-300 shadow-sm tracking-wide hover:bg-gray-50 transition-colors">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VS Badge -->
+      <div class="flex items-center justify-center z-10 self-center">
+        <div class="w-10 h-10 rounded-full bg-[#1D4666] border-2 border-[#234E76] flex items-center justify-center shadow-md flex-shrink-0">
+          <span class="text-white font-bold text-xs tracking-widest">VS</span>
+        </div>
+      </div>
+
+      <!-- Proposed Plan Card -->
+      <div class="flex-1 bg-white border border-gray-200 rounded shadow-sm p-0 overflow-hidden">
+        <div class="px-6 py-2 border-b border-gray-100">
+          <div class="flex items-center justify-between">
+            <span class="text-[#1D4666] text-sm font-medium">Proposed Plan</span>
+            <div class="relative">
+              <select class="text-xs font-medium border border-black rounded px-2 py-1 appearance-none pr-6 bg-white cursor-pointer">
+                <option>2026 (zach at 4)</option>
+              </select>
+              <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                <path d="M1 1L5 5L9 1" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-4 pt-3">
+          <div class="flex flex-wrap gap-x-4 gap-y-2">
+            <!-- RMD Options -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">RMD Options</label>
+              <div class="relative">
+                <select class="text-[10px] border border-black/80 rounded px-2 py-1 appearance-none pr-6 bg-white w-28 cursor-pointer text-gray-700">
+                  <option>plan1 (Feb 11)</option>
+                </select>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M0 0L4.2 4.2L8.4 0" stroke="#6B7280" stroke-width="1.575" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Social Security Options -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Social Security Options</label>
+              <div class="relative">
+                <select class="text-[10px] border border-black/80 rounded px-2 py-1 appearance-none pr-6 bg-white w-28 cursor-pointer text-gray-700">
+                  <option>Claim Early</option>
+                </select>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M0 0L4.2 4.2L8.4 0" stroke="#6B7280" stroke-width="1.575" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Primary Benefits Claimed -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Primary Benefits Claimed</label>
+              <div class="relative">
+                <input type="text" value="06/05/2084" class="text-[10px] border border-black/80 rounded px-2 py-1 bg-white w-28 text-gray-700 pr-7" placeholder="mm/dd/yyyy"/>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="12" height="13" viewBox="0 0 12 13" fill="none">
+                  <path d="M10.5 1.17578H9.89844V0H8.75V1.17578H2.89844V0H1.75V1.17578H1.14844C0.519531 1.17578 0 1.69531 0 2.35156V11.6758C0 12.3047 0.519531 12.8516 1.14844 12.8516H10.5C11.1289 12.8516 11.6484 12.3047 11.6484 11.6758V2.35156C11.6484 1.69531 11.1289 1.17578 10.5 1.17578ZM10.5 11.6758H1.14844V5.25H10.5V11.6758ZM10.5 4.10156H1.14844V2.35156H10.5V4.10156Z" fill="#9CA3AF"/>
+                </svg>
+              </div>
+            </div>
+            <!-- Secondary Benefits Claimed -->
+            <div class="flex flex-col gap-1">
+              <label class="text-[10px] font-medium text-black/46 capitalize tracking-wide">Secondary Benefits Claimed</label>
+              <div class="relative">
+                <input type="text" class="text-[10px] border border-black/80 rounded px-2 py-1 bg-white w-28 text-gray-400 pr-7" placeholder="mm/dd/yyyy"/>
+                <svg class="absolute right-1.5 top-1/2 -translate-y-1/2 pointer-events-none" width="12" height="13" viewBox="0 0 12 13" fill="none">
+                  <path d="M10.5 1.17578H9.89844V0H8.75V1.17578H2.89844V0H1.75V1.17578H1.14844C0.519531 1.17578 0 1.69531 0 2.35156V11.6758C0 12.3047 0.519531 12.8516 1.14844 12.8516H10.5C11.1289 12.8516 11.6484 12.3047 11.6484 11.6758V2.35156C11.6484 1.69531 11.1289 1.17578 10.5 1.17578ZM10.5 11.6758H1.14844V5.25H10.5V11.6758ZM10.5 4.10156H1.14844V2.35156H10.5V4.10156Z" fill="#9CA3AF"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- Actions -->
+          <div class="flex gap-2 mt-3 justify-end">
+            <button (click)="onCalculate()" class="bg-[#234E76] text-white text-xs font-medium uppercase px-4 py-1.5 rounded shadow tracking-wide hover:bg-[#1D4666] transition-colors">Calculate</button>
+            <button (click)="onReset()" class="bg-white text-gray-600 text-xs font-medium uppercase px-4 py-1.5 rounded border border-gray-300 shadow-sm tracking-wide hover:bg-gray-50 transition-colors">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social Security Claim Status Bar -->
+    <div class="bg-[#EDF0F7] border border-gray-200 rounded shadow-sm px-4 py-3 mb-4 flex flex-wrap items-center gap-4">
+      <span class="text-[#234E76] text-sm font-medium">Social Security Claim Status</span>
+      <div class="flex items-center gap-2">
+        <span class="text-gray-700 text-xs font-medium">Primary</span>
+        <span class="bg-[#EDF0F7] text-gray-500 text-[10px] px-2 py-0.5 rounded">Benefit unclaimed</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-gray-700 text-xs font-medium">Spouse</span>
+        <span class="bg-[#EDF0F7] text-gray-500 text-[10px] px-2 py-0.5 rounded">Benefit unclaimed</span>
+      </div>
+      <div class="flex items-center gap-2 ml-auto">
+        <span class="text-gray-700 text-xs font-medium">Long-term Care</span>
+        <!-- Toggle Switch -->
+        <button
+          (click)="longTermCareEnabled.set(!longTermCareEnabled())"
+          class="relative inline-flex h-5 w-9 items-center rounded-full transition-colors focus:outline-none"
+          [class.bg-[#1D4666]]="longTermCareEnabled()"
+          [class.bg-gray-300]="!longTermCareEnabled()"
+        >
+          <span
+            class="inline-block h-3.5 w-3.5 transform rounded-full bg-white shadow transition-transform"
+            [class.translate-x-4]="longTermCareEnabled()"
+            [class.translate-x-1]="!longTermCareEnabled()"
+          ></span>
+        </button>
+        <input type="text" class="border border-gray-200 rounded px-2 py-1 text-xs w-24 text-gray-500 bg-white" placeholder=""/>
+        <input type="text" class="border border-gray-200 rounded px-2 py-1 text-xs w-24 text-gray-500 bg-white" placeholder=""/>
+      </div>
+    </div>
+
+    <!-- Gross Income Table -->
+    <div class="bg-white border border-gray-200 rounded shadow-sm overflow-hidden mb-4">
+      <!-- Table Header -->
+      <div class="bg-[#1D4666] flex items-center px-6 py-3">
+        <div class="flex-1 flex items-center gap-2">
+          <span class="text-white text-sm font-medium">Gross Income</span>
+          <svg width="6" height="3" viewBox="0 0 6 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0L2.92578 2.92578L5.85156 0H0Z" fill="white"/>
+          </svg>
+        </div>
+        <div class="w-48 text-center text-white text-sm font-medium">Current Plan</div>
+        <div class="w-48 text-center text-white text-sm font-medium">Proposed Plan</div>
+        <div class="w-32 text-center text-white text-sm font-normal">Difference</div>
+      </div>
+      <!-- Table Rows -->
+      @for (row of grossIncomeRows; track row.label) {
+        <div class="flex items-center px-6 py-3 border-t border-gray-100" [class.bg-gray-50]="row.isBold">
+          <div class="flex-1 text-sm" [class.font-medium]="row.isBold" [class.font-normal]="!row.isBold" [class.text-gray-800]="!row.isBold" [class.text-gray-900]="row.isBold">{{ row.label }}</div>
+          <div class="w-48 text-center text-sm font-medium text-gray-900">{{ row.currentPlan }}</div>
+          <div class="w-48 text-center text-sm font-medium text-gray-900">{{ row.proposedPlan }}</div>
+          <div class="w-32 text-center text-sm font-medium"
+            [class.text-green-600]="row.diffType === 'zero'"
+            [class.text-red-500]="row.diffType === 'positive'"
+            [class.text-blue-600]="row.diffType === 'negative'">
+            {{ row.difference }}
+          </div>
+        </div>
+      }
+    </div>
+
+    <!-- Taxable Income Table -->
+    <div class="bg-white border border-gray-200 rounded shadow-sm overflow-hidden mb-4">
+      <!-- Table Header -->
+      <div class="bg-[#1D4666] flex items-center px-6 py-3">
+        <div class="flex-1 flex items-center gap-2">
+          <span class="text-white text-sm font-medium">Taxable Income</span>
+          <svg width="6" height="3" viewBox="0 0 6 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0L2.92578 2.92578L5.85156 0H0Z" fill="white"/>
+          </svg>
+        </div>
+        <div class="w-48 text-center text-white text-sm font-medium">Current Plan</div>
+        <div class="w-48 text-center text-white text-sm font-medium">Proposed Plan</div>
+        <div class="w-32 text-center text-white text-sm font-normal">Difference</div>
+      </div>
+      <!-- Table Rows -->
+      @for (row of taxableIncomeRows; track row.label) {
+        <div class="flex items-center px-6 py-3 border-t border-gray-100" [class.bg-gray-50]="row.isBold">
+          <div class="flex-1 text-sm" [class.font-medium]="row.isBold" [class.font-normal]="!row.isBold" [class.text-gray-800]="!row.isBold" [class.text-gray-900]="row.isBold">{{ row.label }}</div>
+          <div class="w-48 text-center text-sm font-medium text-gray-900">{{ row.currentPlan }}</div>
+          <div class="w-48 text-center text-sm font-medium text-gray-900">{{ row.proposedPlan }}</div>
+          <div class="w-32 text-center text-sm font-medium"
+            [class.text-green-600]="row.diffType === 'zero'"
+            [class.text-red-500]="row.diffType === 'positive'"
+            [class.text-blue-600]="row.diffType === 'negative'">
+            {{ row.difference }}
+          </div>
+        </div>
+      }
+    </div>
+
+    <!-- Yearly Data Tables -->
+    <div class="flex gap-4 mb-4">
+      <!-- Current Plan Yearly Table -->
+      <div class="flex-1 bg-white border border-gray-200 rounded shadow-sm overflow-hidden">
+        <div class="bg-[#1D4666]">
+          <div class="flex">
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Year</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Tax Amount</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Tax Bracket</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">QCD</div>
+            <div class="flex-[1.5] text-center text-white text-xs font-medium py-2 px-2 border-r border-white/20 leading-tight">% Monthly<br>Income Replaced</div>
+            <div class="flex-[1.3] text-center text-white text-xs font-medium py-2 px-2 border-r border-white/20 leading-tight">Net Monthly<br>Income</div>
+            <div class="flex-[1.2] text-center text-white text-xs font-medium py-2 px-2 leading-tight">Medicare<br>Premium</div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center py-6">
+          <span class="text-gray-700 text-sm">No Records Found!</span>
+        </div>
+      </div>
+
+      <!-- Proposed Plan Yearly Table -->
+      <div class="flex-1 bg-white border border-gray-200 rounded shadow-sm overflow-hidden">
+        <div class="bg-[#1D4666]">
+          <div class="flex">
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Year</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Tax Amount</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">Tax Bracket</div>
+            <div class="flex-1 text-center text-white text-xs font-medium py-3 px-2 border-r border-white/20">QCD</div>
+            <div class="flex-[1.5] text-center text-white text-xs font-medium py-2 px-2 border-r border-white/20 leading-tight">% Monthly<br>Income Replaced</div>
+            <div class="flex-[1.3] text-center text-white text-xs font-medium py-2 px-2 border-r border-white/20 leading-tight">Net Monthly<br>Income</div>
+            <div class="flex-[1.2] text-center text-white text-xs font-medium py-2 px-2 leading-tight">Medicare<br>Premium</div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center py-6">
+          <span class="text-gray-700 text-sm">No Records Found!</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Disclaimer -->
+    <div class="pb-6 space-y-2">
+      <p class="text-[10px] text-gray-500 leading-[12.5px]">
+        Non IRA/Retirement assets will not have their short/long term capital gains, interest, nor dividends calculated in any annualized tax calculations. We only show the contribution/distribution and the end value based on a straight line rate of return at death. Taxes at death are not calculated assuming all assets will receive a step up in cost basis.
+      </p>
+      <p class="text-[10px] text-gray-500 leading-[12.5px]">
+        Information and interactive calculators are made available to you as self-help tools for your independent use and are not intended to provide investment advice. JWC/JWCA nor its representatives cannot and do not guarantee their applicability or accuracy in regards to your individual circumstances. All examples are hypothetical and are for illustrative purposes. You are encouraged to seek personalized advice from a qualified professional regarding your financial decisions.
+      </p>
+      <p class="text-[10px] text-gray-500">
+        &copy; 2026 inTELOS<sup class="text-[7px]">fp</sup>
+      </p>
+    </div>
+
+  </div>
+</div>
